@@ -1,0 +1,51 @@
+# ─── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# ─── Virtual Environments ────────────────────────────────────
+.venv/
+.venv311/
+venv/
+env/
+
+# ─── Environment / Secrets ───────────────────────────────────
+.env
+*.pem
+
+# ─── Training Data (WAV clips — too large for Git) ──────────
+data/raw_triggers/*
+!data/raw_triggers/.gitkeep
+data/review/*
+!data/review/.gitkeep
+data/spectrograms/*
+!data/spectrograms/.gitkeep
+
+# ─── Trained Models (binary, >10 MB each) ────────────────────
+data/models/*.h5
+data/models/*.keras
+data/models/*.tflite
+
+# ─── Runtime Artifacts ───────────────────────────────────────
+temp_triggers/*
+!temp_triggers/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# ─── OS / Editor ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ─── Gemini agent metadata ───────────────────────────────────
+.agents/

@@ -1,0 +1,8 @@
+numpy>=1.26
+sounddevice>=0.4.6
+scipy>=1.11
+librosa>=0.10.2
+matplotlib>=3.8
+pillow>=10.2
+python-dotenv>=1.0
+ai-edge-litert==2.1.3

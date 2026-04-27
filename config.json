@@ -1,0 +1,27 @@
+{
+  "default": {
+    "pattern": "generic_warning",
+    "intensity": "medium",
+    "cooldown_ms": 1200
+  },
+  "siren": {
+    "pattern": "strobe_red_max",
+    "intensity": "maximum",
+    "cooldown_ms": 800
+  },
+  "doorbell": {
+    "pattern": "pulse_blue_medium",
+    "intensity": "medium",
+    "cooldown_ms": 1500
+  },
+  "name_call": {
+    "pattern": "amber_double_flash",
+    "intensity": "high",
+    "cooldown_ms": 1000
+  },
+  "alarm_clock": {
+    "pattern": "white_fast_flash",
+    "intensity": "high",
+    "cooldown_ms": 900
+  }
+}

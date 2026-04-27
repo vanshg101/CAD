@@ -1,0 +1,27 @@
+{
+  "classes": {
+    "siren": {
+      "id": 1,
+      "pattern_id": 1
+    },
+    "doorbell": {
+      "id": 2,
+      "pattern_id": 11
+    },
+    "alarm_clock": {
+      "id": 3,
+      "pattern_id": 41
+    },
+    "car_horn": {
+      "id": 5,
+      "pattern_id": 42
+    }
+  },
+  "ble": {
+    "device_name": "Aditya-Haptic-Band",
+    "service_uuid": "6E400001-B5A3-F393-E0A9-E50E24DCCA9E",
+    "char_uuid": "6E400002-B5A3-F393-E0A9-E50E24DCCA9E"
+  },
+  "model_version": 10,
+  "min_clips_to_train": 15
+}

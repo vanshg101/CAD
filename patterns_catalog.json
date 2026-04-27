@@ -1,0 +1,67 @@
+{
+  "_description": "Shared pattern catalog — same IDs on laptop and ESP32. User assigns a pattern_id to each sound class. Laptop sends the ID (1 byte), ESP32 executes locally.",
+  "_led_effects": "solid=hold color, pulse=fade in/out, strobe=rapid on/off, double_flash=2 blinks+pause, triple_flash=3 blinks+pause, breathing=slow sine, wave=ramp up then off, sos=SOS morse",
+  "_vibration_effects": "off, gentle=soft single, strong=hard single, double_tap=2 quick, triple_tap=3 quick, rapid_buzz=continuous fast, long_hold=sustained, heartbeat=2 beats+pause, escalate=increasing intensity",
+
+  "patterns": {
+    "1":  {"name": "🔴 Red Strobe + Strong Pulse",       "led": "strobe",       "color": [255,0,0],     "vibration": "strong",      "urgency": "critical"},
+    "2":  {"name": "🔴 Red Solid + Rapid Buzz",          "led": "solid",        "color": [255,0,0],     "vibration": "rapid_buzz",  "urgency": "critical"},
+    "3":  {"name": "🔴 Red SOS + Escalating Vib",        "led": "sos",          "color": [255,0,0],     "vibration": "escalate",    "urgency": "critical"},
+    "4":  {"name": "🔴 Red Double Flash + Double Tap",   "led": "double_flash", "color": [255,0,0],     "vibration": "double_tap",  "urgency": "high"},
+    "5":  {"name": "🔴 Red Breathing + Heartbeat",       "led": "breathing",    "color": [255,0,0],     "vibration": "heartbeat",   "urgency": "medium"},
+
+    "6":  {"name": "🟠 Orange Strobe + Strong Pulse",    "led": "strobe",       "color": [255,100,0],   "vibration": "strong",      "urgency": "critical"},
+    "7":  {"name": "🟠 Orange Double Flash + Triple Tap", "led": "double_flash","color": [255,100,0],   "vibration": "triple_tap",  "urgency": "high"},
+    "8":  {"name": "🟠 Orange Pulse + Double Tap",       "led": "pulse",        "color": [255,100,0],   "vibration": "double_tap",  "urgency": "medium"},
+    "9":  {"name": "🟠 Orange Wave + Escalating Vib",    "led": "wave",         "color": [255,100,0],   "vibration": "escalate",    "urgency": "high"},
+    "10": {"name": "🟠 Orange Breathing + Gentle",       "led": "breathing",    "color": [255,100,0],   "vibration": "gentle",      "urgency": "low"},
+
+    "11": {"name": "🟡 Amber Strobe + Rapid Buzz",       "led": "strobe",       "color": [255,180,0],   "vibration": "rapid_buzz",  "urgency": "critical"},
+    "12": {"name": "🟡 Amber Triple Flash + Strong",     "led": "triple_flash", "color": [255,180,0],   "vibration": "strong",      "urgency": "high"},
+    "13": {"name": "🟡 Amber Pulse + Heartbeat",         "led": "pulse",        "color": [255,180,0],   "vibration": "heartbeat",   "urgency": "medium"},
+    "14": {"name": "🟡 Amber Double Flash + Gentle",     "led": "double_flash", "color": [255,180,0],   "vibration": "gentle",      "urgency": "medium"},
+    "15": {"name": "🟡 Amber Solid + Long Hold",         "led": "solid",        "color": [255,180,0],   "vibration": "long_hold",   "urgency": "medium"},
+
+    "16": {"name": "🟢 Green Strobe + Double Tap",       "led": "strobe",       "color": [0,255,0],     "vibration": "double_tap",  "urgency": "high"},
+    "17": {"name": "🟢 Green Pulse + Gentle",            "led": "pulse",        "color": [0,255,0],     "vibration": "gentle",      "urgency": "low"},
+    "18": {"name": "🟢 Green Breathing + Off",           "led": "breathing",    "color": [0,255,0],     "vibration": "off",         "urgency": "info"},
+    "19": {"name": "🟢 Green Wave + Triple Tap",         "led": "wave",         "color": [0,255,0],     "vibration": "triple_tap",  "urgency": "medium"},
+    "20": {"name": "🟢 Green Solid + Heartbeat",         "led": "solid",        "color": [0,255,0],     "vibration": "heartbeat",   "urgency": "low"},
+
+    "21": {"name": "🔵 Blue Strobe + Strong Pulse",      "led": "strobe",       "color": [0,100,255],   "vibration": "strong",      "urgency": "high"},
+    "22": {"name": "🔵 Blue Pulse + Double Tap",         "led": "pulse",        "color": [0,100,255],   "vibration": "double_tap",  "urgency": "medium"},
+    "23": {"name": "🔵 Blue Breathing + Gentle",         "led": "breathing",    "color": [0,100,255],   "vibration": "gentle",      "urgency": "low"},
+    "24": {"name": "🔵 Blue Double Flash + Rapid Buzz",  "led": "double_flash", "color": [0,100,255],   "vibration": "rapid_buzz",  "urgency": "high"},
+    "25": {"name": "🔵 Blue Wave + Long Hold",           "led": "wave",         "color": [0,100,255],   "vibration": "long_hold",   "urgency": "medium"},
+
+    "26": {"name": "🟣 Purple Strobe + Escalating",      "led": "strobe",       "color": [150,0,255],   "vibration": "escalate",    "urgency": "high"},
+    "27": {"name": "🟣 Purple Pulse + Heartbeat",        "led": "pulse",        "color": [150,0,255],   "vibration": "heartbeat",   "urgency": "medium"},
+    "28": {"name": "🟣 Purple Triple Flash + Double Tap","led": "triple_flash", "color": [150,0,255],   "vibration": "double_tap",  "urgency": "medium"},
+    "29": {"name": "🟣 Purple Breathing + Gentle",       "led": "breathing",    "color": [150,0,255],   "vibration": "gentle",      "urgency": "low"},
+    "30": {"name": "🟣 Purple Solid + Strong",           "led": "solid",        "color": [150,0,255],   "vibration": "strong",      "urgency": "medium"},
+
+    "31": {"name": "🩵 Cyan Strobe + Triple Tap",        "led": "strobe",       "color": [0,255,200],   "vibration": "triple_tap",  "urgency": "high"},
+    "32": {"name": "🩵 Cyan Pulse + Strong",             "led": "pulse",        "color": [0,255,200],   "vibration": "strong",      "urgency": "medium"},
+    "33": {"name": "🩵 Cyan Double Flash + Gentle",      "led": "double_flash", "color": [0,255,200],   "vibration": "gentle",      "urgency": "medium"},
+    "34": {"name": "🩵 Cyan Breathing + Double Tap",     "led": "breathing",    "color": [0,255,200],   "vibration": "double_tap",  "urgency": "low"},
+    "35": {"name": "🩵 Cyan Wave + Off",                 "led": "wave",         "color": [0,255,200],   "vibration": "off",         "urgency": "info"},
+
+    "36": {"name": "🩷 Pink Strobe + Rapid Buzz",        "led": "strobe",       "color": [255,50,150],  "vibration": "rapid_buzz",  "urgency": "critical"},
+    "37": {"name": "🩷 Pink Pulse + Double Tap",         "led": "pulse",        "color": [255,50,150],  "vibration": "double_tap",  "urgency": "medium"},
+    "38": {"name": "🩷 Pink Triple Flash + Heartbeat",   "led": "triple_flash", "color": [255,50,150],  "vibration": "heartbeat",   "urgency": "medium"},
+    "39": {"name": "🩷 Pink Breathing + Gentle",         "led": "breathing",    "color": [255,50,150],  "vibration": "gentle",      "urgency": "low"},
+    "40": {"name": "🩷 Pink Solid + Long Hold",          "led": "solid",        "color": [255,50,150],  "vibration": "long_hold",   "urgency": "medium"},
+
+    "41": {"name": "⬜ White Strobe + Escalating",       "led": "strobe",       "color": [255,255,255], "vibration": "escalate",    "urgency": "critical"},
+    "42": {"name": "⬜ White Triple Flash + Strong",     "led": "triple_flash", "color": [255,255,255], "vibration": "strong",      "urgency": "high"},
+    "43": {"name": "⬜ White Pulse + Double Tap",        "led": "pulse",        "color": [255,255,255], "vibration": "double_tap",  "urgency": "medium"},
+    "44": {"name": "⬜ White Breathing + Gentle",        "led": "breathing",    "color": [255,255,255], "vibration": "gentle",      "urgency": "low"},
+    "45": {"name": "⬜ White SOS + Rapid Buzz",          "led": "sos",          "color": [255,255,255], "vibration": "rapid_buzz",  "urgency": "critical"},
+
+    "46": {"name": "🌈 Rainbow Wave + Triple Tap",       "led": "rainbow_wave", "color": [0,0,0],      "vibration": "triple_tap",  "urgency": "info"},
+    "47": {"name": "🌈 Rainbow Strobe + Strong",         "led": "rainbow_strobe","color": [0,0,0],     "vibration": "strong",      "urgency": "high"},
+    "48": {"name": "🔴🔵 Red-Blue Alternate + Rapid",   "led": "alternate",    "color": [255,0,0],     "color2": [0,100,255], "vibration": "rapid_buzz",  "urgency": "critical"},
+    "49": {"name": "🟡🔴 Amber-Red Alternate + Escalate","led": "alternate",   "color": [255,180,0],   "color2": [255,0,0],   "vibration": "escalate",    "urgency": "critical"},
+    "50": {"name": "🔇 Silent + Off (Debug/Mute)",       "led": "off",          "color": [0,0,0],      "vibration": "off",         "urgency": "none"}
+  }
+}
